@@ -1,0 +1,23 @@
+# Stash Override
+name: "NanoCloud 增量规则覆写"
+desc: "相对于 NanoCloud-SiriAI-Node-Select 5.yaml 新增的 16 条规则；保留订阅配置中的其他规则"
+author: "Custom"
+version: 1.0
+
+rules:
+  - "DOMAIN,guzzoni.apple.com,🚀 节点选择"
+  - "DOMAIN,gateway.icloud.com,🚀 节点选择"
+  - "DOMAIN,gs-loc-c.apple.com,🚀 节点选择"
+  - "DOMAIN,gspe1-ssl.Is.apple.com,🚀 节点选择"
+  - "DOMAIN,p150-acsegateway.icloud.com,🚀 节点选择"
+  - "DOMAIN, setup.icloud.com,🚀 节点选择"
+  - "DOMAIN, bag.itunes.apple.com,🚀 节点选择"
+  - "DOMAIN-KEYWORD, siri,🚀 节点选择"
+  - "DOMAIN-SUFFIX, itunes.apple.com,🚀 节点选择"
+  - "DOMAIN-SUFFIX,smp-device-content.apple.com,🚀 节点选择"
+  - "DOMAIN-SUFFIX,xp.apple.com,🚀 节点选择"
+  - "DOMAIN-SUFFIX, mesu.apple.com,🚀 节点选择"
+  - "DOMAIN-SUFFIX,smoot.apple.com,🚀 节点选择"
+  - "DOMAIN-SUFFIX, chatgpt.com,🚀 节点选择"
+  - "DOMAIN-SUFFIX, openai.com,🚀 节点选择"
+  - "DOMAIN-SUFFIX,icloud-content.com,🚀 节点选择"
